@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GtaTestDurations xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Executable>C:\oop\lw2\Task1\x64\Debug\lw2test.exe</Executable>
+  <TestDurations>
+    <TestDuration Test="TestCaseName.TestName" Duration="1" />
+    <TestDuration Test="ReadNumbers.ParsesValidDoubles" Duration="1" />
+    <TestDuration Test="ReadNumbers.ThrowsOnInvalid" Duration="1" />
+    <TestDuration Test="ProcessNumbers.MultipliesByMin" Duration="1" />
+    <TestDuration Test="FormatSortedNumbers.FormatsAndSortsCorrectly" Duration="1" />
+    <TestDuration Test="Integration.Example2" Duration="1" />
+    <TestDuration Test="testone.ParsesValidDoubles" Duration="1" />
+    <TestDuration Test="testerror.ThrowsOnInvalid" Duration="1" />
+    <TestDuration Test="testtwo.MultipliesByMin" Duration="1" />
+    <TestDuration Test="testthree.FormatsAndSortsCorrectly" Duration="1" />
+    <TestDuration Test="testthree.Example2" Duration="1" />
+    <TestDuration Test="ReadNumbers.testOne" Duration="1" />
+    <TestDuration Test="ReadNumbers.testError" Duration="1" />
+    <TestDuration Test="ProcessNumbers.testTwo" Duration="1" />
+    <TestDuration Test="FormatSortedNumbers.testThree" Duration="1" />
+    <TestDuration Test="Integration.testFour" Duration="1" />
+    <TestDuration Test="FormatSortedNumbers.testFive" Duration="1" />
+    <TestDuration Test="testFour." Duration="1" />
+    <TestDuration Test="Full.testFour" Duration="1" />
+    <TestDuration Test="Empty.testFive" Duration="1" />
+  </TestDurations>
+</GtaTestDurations>
